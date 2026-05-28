@@ -4,6 +4,9 @@ A quantitative finance framework designed to model commodity price dynamics in h
 
 ---
 
+## 🔗 Live Demo
+Deploy and test the live application here: https://bigjoe401-coffee-futures-pricing-stochastic-risk-eng-app-qfe3ss.streamlit.app/
+
 # 🚀 Features
 
 * 📈 **Volatility Clustering Analysis:** Implements a `GARCH(1,1)` model to capture market turbulence and sudden supply shocks, moving beyond static variance assumptions.
