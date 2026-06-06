@@ -11,7 +11,7 @@ Deploy and test the live application here: https://bigjoe401-coffee-futures-pric
 
 Access the application dashboard using the link below:
 
-🔗 **Dashboard:** `http://coffeefutures.netlify.app`
+🔗 **Dashboard:** http://coffeefutures.netlify.app
 
 The dashboard provides a centralized interface for monitoring activities, viewing analytics, managing records, and accessing key features of the system.
 
